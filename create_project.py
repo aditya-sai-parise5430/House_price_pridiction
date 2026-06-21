@@ -12,7 +12,7 @@ from sklearn.ensemble import RandomForestRegressor
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 
 # 1. Create Directories
-base_dir = "HousePricePrediction_Antigravity"
+base_dir = "HousePricePrediction_AdityaSai"
 charts_dir = os.path.join(base_dir, "charts")
 os.makedirs(charts_dir, exist_ok=True)
 
